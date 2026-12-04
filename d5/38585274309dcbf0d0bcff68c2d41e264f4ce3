@@ -1,0 +1,22 @@
+packages/dbgpt-core/src/dbgpt/util/dbgpts/repo.py
+  h_5562a1315f8d03 6,107-110,118,128,150-154,162,168,175,190,444-448,450-452,456-459,461,500-502,564
+packages/dbgpt-core/src/dbgpt/util/tests/test_dbgpts_repo.py
+  h_5562a1315f8d03 1,3,70-161
+packages/dbgpt-serve/src/dbgpt_serve/dbgpts/my/api/endpoints.py
+  h_5562a1315f8d03 177-179,197
+packages/dbgpt-serve/src/dbgpt_serve/dbgpts/my/service/service.py
+  h_5562a1315f8d03 185
+packages/dbgpt-serve/src/dbgpt_serve/dbgpts/my/tests/test_uninstall.py
+  h_5562a1315f8d03 1-48
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d538585274309dcbf0d0bcff68c2d41e264f4ce3",
+  "prompts": {},
+  "humans": {
+    "h_5562a1315f8d03": {
+      "author": "alan.cl <alan.cl@antgroup.com>"
+    }
+  }
+}
