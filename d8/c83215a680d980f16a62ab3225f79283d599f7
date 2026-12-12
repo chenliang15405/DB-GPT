@@ -1,17 +1,17 @@
-packages/dbgpt-core/src/dbgpt/util/dbgpts/repo.py
-  h_5562a1315f8d03 6,107-110,118,128,150-154,162,168,175,190,444-448,450-452,456-459,461,500-502,564
-packages/dbgpt-core/src/dbgpt/util/tests/test_dbgpts_repo.py
-  h_5562a1315f8d03 1,3,70-161
 packages/dbgpt-serve/src/dbgpt_serve/dbgpts/my/api/endpoints.py
   h_5562a1315f8d03 177-179,197
-packages/dbgpt-serve/src/dbgpt_serve/dbgpts/my/service/service.py
-  h_5562a1315f8d03 185
+packages/dbgpt-core/src/dbgpt/util/tests/test_dbgpts_repo.py
+  h_5562a1315f8d03 1,3,70-161
 packages/dbgpt-serve/src/dbgpt_serve/dbgpts/my/tests/test_uninstall.py
   h_5562a1315f8d03 1-48
+packages/dbgpt-core/src/dbgpt/util/dbgpts/repo.py
+  h_5562a1315f8d03 6,107-110,118,128,150-154,162,168,175,190,444-448,450-452,456-459,461,500-502,564
+packages/dbgpt-serve/src/dbgpt_serve/dbgpts/my/service/service.py
+  h_5562a1315f8d03 185
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.5",
+  "git_ai_version": "1.7.8",
   "base_commit_sha": "d8c83215a680d980f16a62ab3225f79283d599f7",
   "prompts": {},
   "humans": {
