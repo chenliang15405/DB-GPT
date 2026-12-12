@@ -1,0 +1,12 @@
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a4d3740d4867c43c4c36d31b7d8553e81279edc4",
+  "prompts": {},
+  "humans": {
+    "h_5562a1315f8d03": {
+      "author": "alan.cl <alan.cl@antgroup.com>"
+    }
+  }
+}
