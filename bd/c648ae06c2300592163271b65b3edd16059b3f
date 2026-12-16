@@ -1,0 +1,28 @@
+packages/dbgpt-core/src/dbgpt/model/cluster/tests/test_llm_client.py
+  s_dff17fe6cd76e4::t_287c1201d16fac 100-108
+  s_dff17fe6cd76e4::t_81dca5524e79bf 8,84-96,99
+  s_dff17fe6cd76e4::t_cf999dfc7ce644 97-98
+packages/dbgpt-core/src/dbgpt/agent/core/memory/llm.py
+  s_dff17fe6cd76e4::t_2adab5feabb9cc 60-61,65,76
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "bdc648ae06c2300592163271b65b3edd16059b3f",
+  "prompts": {},
+  "sessions": {
+    "s_dff17fe6cd76e4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a269df-cb2f-7d21-8d91-503a69ce6691",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "alan.cl <alan.cl@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_287c1201d16fac": 1,
+    "t_2adab5feabb9cc": 1,
+    "t_81dca5524e79bf": 1
+  }
+}
