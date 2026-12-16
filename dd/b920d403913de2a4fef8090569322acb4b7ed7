@@ -1,0 +1,25 @@
+packages/dbgpt-core/src/dbgpt/model/proxy/tests/test_model_metadata_cache.py
+  s_dff17fe6cd76e4::t_62619f03198c7f 31-32,37,41-42,48
+packages/dbgpt-core/src/dbgpt/core/interface/llm.py
+  s_dff17fe6cd76e4::t_59e7b2c3cffd08 1104-1109
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "ddb920d403913de2a4fef8090569322acb4b7ed7",
+  "prompts": {},
+  "sessions": {
+    "s_dff17fe6cd76e4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a269df-cb2f-7d21-8d91-503a69ce6691",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "alan.cl <alan.cl@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_59e7b2c3cffd08": 1,
+    "t_62619f03198c7f": 1
+  }
+}
