@@ -1,0 +1,33 @@
+packages/dbgpt-core/src/dbgpt/model/cluster/registry.py
+  s_764c65a7d79284::t_0dd9c06346b0a3 167,181,215,254-255
+packages/dbgpt-core/src/dbgpt/model/cluster/tests/registry_impl/test_storage_registry.py
+  s_764c65a7d79284::t_4f3d84b0bf8099 4,135-146
+packages/dbgpt-core/src/dbgpt/model/cluster/registry_impl/db_storage.py
+  s_764c65a7d79284::t_12413eedb9226b 16,70-80
+  s_764c65a7d79284::t_d57337d6d5ac06 81-82
+packages/dbgpt-core/src/dbgpt/model/cluster/registry_impl/storage.py
+  s_764c65a7d79284::t_12413eedb9226b 199-203,219,250-270,278-280,284
+packages/dbgpt-core/src/dbgpt/model/cluster/controller/tests/test_registry.py
+  s_764c65a7d79284::t_4f3d84b0bf8099 2,40,43-49,115-116,123
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "cdb7090f4dee080d69e677cccc54cd1c6205da31",
+  "prompts": {},
+  "sessions": {
+    "s_764c65a7d79284": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2cb7a-c58d-75f2-9a62-dc60d729013b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "alan.cl <alan.cl@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0dd9c06346b0a3": 26,
+    "t_12413eedb9226b": 26,
+    "t_4f3d84b0bf8099": 26
+  }
+}
