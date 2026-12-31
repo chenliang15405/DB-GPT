@@ -1,0 +1,30 @@
+packages/dbgpt-core/src/dbgpt/model/cluster/worker/manager.py
+  s_764c65a7d79284::t_dc07ff79cc4936 93-95
+  s_764c65a7d79284::t_1b7c09aa917ec6 92,96-105,171,179,211,726,775
+packages/dbgpt-core/src/dbgpt/model/cluster/worker/tests/test_gateway_identity.py
+  s_764c65a7d79284::t_9a1abb2b542264 1,3,121-136,140-153
+  s_764c65a7d79284::t_dc07ff79cc4936 137-139
+packages/dbgpt-core/src/dbgpt/model/cluster/manager_base.py
+  s_764c65a7d79284::t_1b7c09aa917ec6 29
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "c71eb92302c635f51696629220ee51657bebe633",
+  "prompts": {},
+  "sessions": {
+    "s_764c65a7d79284": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2cb7a-c58d-75f2-9a62-dc60d729013b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "alan.cl <alan.cl@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1b7c09aa917ec6": 15,
+    "t_9a1abb2b542264": 15,
+    "t_dc07ff79cc4936": 15
+  }
+}

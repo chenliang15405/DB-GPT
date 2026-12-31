@@ -1,0 +1,257 @@
+web/new-components/dashboard/DashboardCreatePage.test.tsx
+  s_764c65a7d79284::t_d0efbb00f2abb1 14-20
+packages/dbgpt-core/src/dbgpt/model/model_id.py
+  s_764c65a7d79284::t_f7c7a06bbe6abc 1-32,35-46
+  s_764c65a7d79284::t_776f9eb9df554c 33-34,47-54
+docs/i18n/zh-CN/docusaurus-plugin-content-docs/current/installation/advanced_usage/OpenAI_SDK_call.md
+  s_764c65a7d79284::t_aa507ebf40da8a 34-42
+packages/dbgpt-core/src/dbgpt/model/cluster/apiserver/api.py
+  s_764c65a7d79284::t_354689679aabfe 323
+  s_764c65a7d79284::t_776f9eb9df554c 50-51,282-288,312,315-318,321
+packages/dbgpt-serve/src/dbgpt_serve/model/api/endpoints.py
+  s_764c65a7d79284::t_354689679aabfe 208-211,313-315
+  s_764c65a7d79284::t_4f4488ad3f08e1 3,21,169-172,197-207,212-227,800-804,808,815-817
+  s_764c65a7d79284::t_ab7d27ca5771b2 245-246,283-293,316-318,339,635,704-705,739,782
+web/client/api/request.ts
+  s_764c65a7d79284::t_fbb59e80f16686 60,127
+web/components/taskflow/editor/DebugDrawer.tsx
+  s_764c65a7d79284::t_d0efbb00f2abb1 2,31,39
+packages/dbgpt-core/src/dbgpt/agent/util/llm/strategy/priority.py
+  s_764c65a7d79284::t_0a1dd88f6e7071 7-8,31-32,38-39
+  s_764c65a7d79284::t_354689679aabfe 33-37
+web/types/model.ts
+  s_764c65a7d79284::t_fbb59e80f16686 3-9,13-15
+web/pages/chat/index.tsx
+  s_764c65a7d79284::t_dce328f2fd4875 129-130,142-143
+  s_764c65a7d79284::t_3b65b5445f6dcb 5,97,138-141
+packages/dbgpt-serve/src/dbgpt_serve/model/tests/test_xm4_provider.py
+  s_764c65a7d79284::t_ab7d27ca5771b2 47
+web/components/taskflow/editor/PropertyPanel.tsx
+  s_764c65a7d79284::t_d0efbb00f2abb1 5,35,54
+packages/dbgpt-app/src/dbgpt_app/openapi/api_v1/tests/test_react_history.py
+  s_764c65a7d79284::t_f87c6c40f9f05d 4,8,17-19,36-38,40-61,63-65
+  s_764c65a7d79284::t_a1330f4f73f8f0 39,62
+  s_764c65a7d79284::t_a7b84c97653870 66-67
+web/pages/mobile/chat/components/ModelSelector.tsx
+  s_764c65a7d79284::t_3b65b5445f6dcb 10,12,15-16,22,25-26,29,34,44,46,53
+web/components/models_evaluation/NewEvaluationModal.tsx
+  s_764c65a7d79284::t_d0efbb00f2abb1 4,7-8,24
+web/pages/construct/models-config/index.tsx
+  s_764c65a7d79284::t_fbb59e80f16686 15,230
+web/new-components/scheduled-task/EditScheduledTaskDrawer.tsx
+  s_764c65a7d79284::t_d0efbb00f2abb1 1,5,24,134
+packages/dbgpt-core/src/dbgpt/model/cluster/apiserver/tests/test_api.py
+  s_764c65a7d79284::t_16e379f053477a 6,8-9,14,17,69-96
+  s_764c65a7d79284::t_bfe22ef9c5ca77 97-98
+packages/dbgpt-core/src/dbgpt/model/cluster/registry_impl/storage.py
+  s_764c65a7d79284::t_9ad9f48abaee21 304,317,347
+  s_764c65a7d79284::t_776f9eb9df554c 328,330
+web/pages/construct/models/index.tsx
+  s_764c65a7d79284::t_77aa3d26024cc9 3,8,26-36,39,56,66,82,150,169-170,228
+packages/dbgpt-app/src/dbgpt_app/openapi/api_v1/api_v1.py
+  s_764c65a7d79284::t_4f4488ad3f08e1 35,60,709-713,715,719,723-727
+web/lib/model-runtime.ts
+  s_764c65a7d79284::t_fbb59e80f16686 1-4,7-27
+  s_764c65a7d79284::t_e8ecc8887390e0 28
+web/app/chat-context.tsx
+  s_764c65a7d79284::t_fbb59e80f16686 3,11-12,24,75,132,146,232
+  s_764c65a7d79284::t_2876885032d8ff 133-137
+  s_764c65a7d79284::t_c730b13eba3e28 204-207,209-210,212
+  s_764c65a7d79284::t_dce328f2fd4875 116,147-151,208,211
+web/pages/construct/prompt/[type]/index.tsx
+  s_764c65a7d79284::t_d0efbb00f2abb1 10,97,125
+  s_764c65a7d79284::t_2876885032d8ff 486-492
+packages/dbgpt-core/src/dbgpt/model/cluster/tests/test_llm_client.py
+  s_764c65a7d79284::t_92de8090ac8674 66-81,85-93
+  s_764c65a7d79284::t_354689679aabfe 82-84
+  s_764c65a7d79284::t_0a2b4c41ea429e 65
+packages/dbgpt-core/src/dbgpt/model/cluster/worker/tests/test_manager.py
+  s_764c65a7d79284::t_354689679aabfe 21-25
+  s_764c65a7d79284::t_37dbeae1a2fc9b 123-130,141,155-156
+  s_764c65a7d79284::t_11f3ac3e5f6673 9,26-27,98,131-140,142-154,157-166
+  s_764c65a7d79284::t_a7a8fc32783aba 167-168
+web/pages/dashboards/new.tsx
+  s_764c65a7d79284::t_d0efbb00f2abb1 35,214
+web/components/knowledge/embedded-chat.tsx
+  s_764c65a7d79284::t_d0efbb00f2abb1 1-2,19,127-129,387
+packages/dbgpt-core/src/dbgpt/model/cluster/worker/remote_manager.py
+  s_764c65a7d79284::t_776f9eb9df554c 11,14,177-180,209,212
+  s_764c65a7d79284::t_354689679aabfe 172-176,204-208,210-211
+packages/dbgpt-core/src/dbgpt/model/cluster/base.py
+  s_764c65a7d79284::t_f7c7a06bbe6abc 98-101,104-105
+  s_764c65a7d79284::t_5f4862d06efaf6 102-103
+packages/dbgpt-core/src/dbgpt/model/cluster/worker/manager.py
+  s_764c65a7d79284::t_776f9eb9df554c 439-441
+  s_764c65a7d79284::t_354689679aabfe 47-51,373-375
+  s_764c65a7d79284::t_ab7d27ca5771b2 45,371-372,376,380-381,383,387,395,398-406,408
+  s_764c65a7d79284::t_5f4862d06efaf6 12,324,377-379
+  s_764c65a7d79284::t_f7c7a06bbe6abc 11,230,241-244,296,305-308,325-327,438,483-493,510,540,604-606,608,611-612,743
+web/pages/mobile/chat/components/ChatDialog.tsx
+  s_764c65a7d79284::t_77aa3d26024cc9 1,25-26,120-121
+packages/dbgpt-core/src/dbgpt/model/cluster/storage.py
+  s_764c65a7d79284::t_ab7d27ca5771b2 11,23,36,57-58,69,118,230-233
+web/components/chat/header/model-selector.tsx
+  s_764c65a7d79284::t_2876885032d8ff 6,36-39
+  s_764c65a7d79284::t_3b65b5445f6dcb 10,40,42-59,62-64,71-72,74-75
+  s_764c65a7d79284::t_dce328f2fd4875 69
+  s_764c65a7d79284::t_06a55c1d4a85e4 41
+web/pages/index.tsx
+  s_764c65a7d79284::t_dce328f2fd4875 2983-2986,3143,3169,4382-4383
+packages/dbgpt-core/src/dbgpt/agent/core/base_agent.py
+  s_764c65a7d79284::t_9ad9f48abaee21 1291,1340,1345-1346,1348,1360
+  s_764c65a7d79284::t_0a1dd88f6e7071 18,1284,1290,1349
+  s_764c65a7d79284::t_354689679aabfe 1285-1288
+web/new-components/scheduled-task/SaveAsScheduledTaskDrawer.test.tsx
+  s_764c65a7d79284::t_2876885032d8ff 9-17,73,75,78
+web/new-components/scheduled-task/SaveAsScheduledTaskDrawer.tsx
+  s_764c65a7d79284::t_2876885032d8ff 1,205-207
+packages/dbgpt-app/src/dbgpt_app/openapi/api_v1/agentic_data_api.py
+  s_764c65a7d79284::t_0a1dd88f6e7071 3748
+web/new-components/scheduled-task/TaskManagement.test.tsx
+  s_764c65a7d79284::t_77aa3d26024cc9 17
+packages/dbgpt-app/src/dbgpt_app/openapi/api_v1/harness_pi_stream.py
+  s_764c65a7d79284::t_0a1dd88f6e7071 1155
+packages/dbgpt-serve/src/dbgpt_serve/model/tests/test_provider_routing.py
+  s_764c65a7d79284::t_88c92e2b742399 2-6,9-11,13-19,23-28,77-126,153-159,161-176
+  s_764c65a7d79284::t_37dbeae1a2fc9b 44,46,53,55-56,74-75
+  s_764c65a7d79284::t_4798fe60eef6c3 143-147
+  s_764c65a7d79284::t_87c5655d13c293 1,29-43,45,47-52,54,57-73,76
+  s_764c65a7d79284::t_3158ddcf2a46ef 12,160
+  s_764c65a7d79284::t_ec61e508f7e787 7-8,20-22,127-142,148-152
+web/new-components/common/modelSelector/index.tsx
+  s_764c65a7d79284::t_3b65b5445f6dcb 2,5,10,16-17,28-31
+packages/dbgpt-serve/src/dbgpt_serve/flow/service/generation_service.py
+  s_764c65a7d79284::t_5f4862d06efaf6 776,799,805
+  s_764c65a7d79284::t_0a1dd88f6e7071 22,826-831
+packages/dbgpt-serve/src/dbgpt_serve/conversation/service/service.py
+  s_764c65a7d79284::t_0a1dd88f6e7071 226-227
+web/lib/model-runtime.test.ts
+  s_764c65a7d79284::t_5c7edbdd8755ca 1,7-8,13-26
+packages/dbgpt-app/src/dbgpt_app/openapi/api_v1/tests/test_model_types.py
+  s_764c65a7d79284::t_354689679aabfe 14-16,32-34,40-42,58-63
+  s_764c65a7d79284::t_e0736ef07278b8 1-13,17-31,35-39,43-57,64-72
+web/components/knowledge/space-form.tsx
+  s_764c65a7d79284::t_d0efbb00f2abb1 1,31,215
+packages/dbgpt-core/src/dbgpt/core/_private/prompt_registry.py
+  s_764c65a7d79284::t_a1330f4f73f8f0 90-93
+packages/dbgpt-serve/src/dbgpt_serve/model/serve.py
+  s_764c65a7d79284::t_824d070c9e4da4 81,90-92
+  s_764c65a7d79284::t_5f4862d06efaf6 93-97
+packages/dbgpt-core/src/dbgpt/model/cluster/registry.py
+  s_764c65a7d79284::t_776f9eb9df554c 13,18-25,224-228
+  s_764c65a7d79284::t_9ad9f48abaee21 70,77,87,89,217,222,236
+web/components/taskflow/editor/ConversationPanel.tsx
+  s_764c65a7d79284::t_d0efbb00f2abb1 1,37,275
+web/pages/taskflow/editor.tsx
+  s_764c65a7d79284::t_d0efbb00f2abb1 81
+packages/dbgpt-serve/src/dbgpt_serve/model/api/schemas.py
+  s_764c65a7d79284::t_4f4488ad3f08e1 36-39
+packages/dbgpt-serve/src/dbgpt_serve/model/models/model_adapter.py
+  s_764c65a7d79284::t_354689679aabfe 37-39
+  s_764c65a7d79284::t_824d070c9e4da4 17-32,34,45-57
+  s_764c65a7d79284::t_5f4862d06efaf6 33,35-36,40-44
+  s_764c65a7d79284::t_ab7d27ca5771b2 115-116
+web/new-components/chat/input/ModelSwitcher.tsx
+  s_764c65a7d79284::t_3b65b5445f6dcb 1,9,33,37-39
+web/pages/mobile/chat/index.tsx
+  s_764c65a7d79284::t_3b65b5445f6dcb 4,78
+  s_764c65a7d79284::t_dce328f2fd4875 81-82
+docs/docs/installation/advanced_usage/OpenAI_SDK_call.md
+  s_764c65a7d79284::t_aa507ebf40da8a 34-44
+web/tests/dashboard-e2e/gallery-asset-migration.spec.ts
+  s_764c65a7d79284::t_a6e1aa736c2efd 166-169,178-183,195-196,198-211,216-225
+  s_764c65a7d79284::t_9a40ff03c6c87a 212-215
+  s_764c65a7d79284::t_7ea83896579d21 170-177,184-194,226-227
+  s_764c65a7d79284::t_fbb59e80f16686 248,286
+  s_764c65a7d79284::t_c730b13eba3e28 197
+packages/dbgpt-core/src/dbgpt/model/parameter.py
+  s_764c65a7d79284::t_5f4862d06efaf6 14,293-294
+web/pages/construct/scheduled-tasks/[taskId].tsx
+  s_764c65a7d79284::t_2876885032d8ff 1,239-243
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "26fa35f9b06eaa9cc98b017f4395ecb1a39d011f",
+  "prompts": {},
+  "sessions": {
+    "s_764c65a7d79284": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2cb7a-c58d-75f2-9a62-dc60d729013b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "alan.cl <alan.cl@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0a1dd88f6e7071": 2,
+    "t_0a2a5834644881": 2,
+    "t_11f3ac3e5f6673": 2,
+    "t_16e379f053477a": 2,
+    "t_1d978aaeebb812": 7,
+    "t_1e2f73a8b39b63": 1,
+    "t_2185a15c564b30": 2,
+    "t_22db0f5179c18b": 4,
+    "t_2876885032d8ff": 2,
+    "t_3158ddcf2a46ef": 2,
+    "t_354689679aabfe": 2,
+    "t_37dbeae1a2fc9b": 2,
+    "t_3b65b5445f6dcb": 2,
+    "t_4029f630a43598": 3,
+    "t_42a17aa00669ef": 3,
+    "t_4798fe60eef6c3": 2,
+    "t_4948e3087cce0e": 7,
+    "t_4f4488ad3f08e1": 2,
+    "t_516724e4df293e": 2,
+    "t_5358d53462e40a": 1,
+    "t_55f71b9f412653": 3,
+    "t_5bd3ee2f00ac23": 3,
+    "t_5c4bfeb22965d3": 3,
+    "t_5c7edbdd8755ca": 2,
+    "t_5f4862d06efaf6": 2,
+    "t_6181a5812ad34d": 1,
+    "t_726ddbd36a853e": 9,
+    "t_7382806d0e14ce": 1,
+    "t_73ff9f45fa9dc6": 9,
+    "t_758ab4d455e2f3": 1,
+    "t_768da99d024e6e": 1,
+    "t_776f9eb9df554c": 2,
+    "t_77aa3d26024cc9": 2,
+    "t_7ea83896579d21": 2,
+    "t_824d070c9e4da4": 2,
+    "t_82b7315f66b2f6": 9,
+    "t_87c5655d13c293": 2,
+    "t_88c92e2b742399": 2,
+    "t_8f646b7fe786d3": 7,
+    "t_92de8090ac8674": 2,
+    "t_9a40ff03c6c87a": 2,
+    "t_9ad9f48abaee21": 2,
+    "t_9ca0510445386c": 7,
+    "t_a1330f4f73f8f0": 2,
+    "t_a28a9f09878e7e": 3,
+    "t_a59383f580a2f4": 9,
+    "t_a6e1aa736c2efd": 2,
+    "t_a791ecf0cf7b2f": 2,
+    "t_a86962bc411c55": 9,
+    "t_aa507ebf40da8a": 2,
+    "t_ab7d27ca5771b2": 2,
+    "t_b5a8fcb5cf9d82": 1,
+    "t_c3f8f1c6fad12f": 3,
+    "t_c730b13eba3e28": 2,
+    "t_c7457bf8cc8f89": 7,
+    "t_d0efbb00f2abb1": 2,
+    "t_d3614559b92d64": 1,
+    "t_dce328f2fd4875": 2,
+    "t_e0736ef07278b8": 2,
+    "t_e529dbe544d3f6": 2,
+    "t_e7d933b766605a": 2,
+    "t_e88dfd60397c3d": 1,
+    "t_ec61e508f7e787": 2,
+    "t_ef1d16fce64873": 2,
+    "t_f0f504b1e3f2db": 1,
+    "t_f7c7a06bbe6abc": 2,
+    "t_f87c6c40f9f05d": 2,
+    "t_fbb59e80f16686": 2
+  }
+}

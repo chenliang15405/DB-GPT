@@ -1,0 +1,105 @@
+packages/dbgpt-core/src/dbgpt/model/cluster/registry_impl/storage.py
+  s_764c65a7d79284::t_6efaef91f6d829 87,122,136,150,165,201-205,219,273
+packages/dbgpt-core/src/dbgpt/core/interface/parameter.py
+  s_764c65a7d79284::t_49a357e2479f33 79,82-86
+  s_764c65a7d79284::t_68d023b3561bc7 80-81
+packages/dbgpt-core/src/dbgpt/util/configure/manager.py
+  s_764c65a7d79284::t_49a357e2479f33 741-742
+assets/schema/dbgpt.sql
+  s_764c65a7d79284::t_6efaef91f6d829 467
+web/types/model.ts
+  s_764c65a7d79284::t_347b59c02d87b6 8,17
+packages/dbgpt-app/src/dbgpt_app/openapi/api_v1/api_v1.py
+  s_764c65a7d79284::t_347b59c02d87b6 726
+docs/docs/installation/advanced_usage/OpenAI_SDK_call.md
+  s_764c65a7d79284::t_b19ad5633f1b9f 45-74
+packages/dbgpt-serve/src/dbgpt_serve/model/api/schemas.py
+  s_764c65a7d79284::t_347b59c02d87b6 40
+packages/dbgpt-serve/src/dbgpt_serve/model/api/endpoints.py
+  s_764c65a7d79284::t_05dcc5e835cb6e 536,692,802-803,814,826,934-935
+  s_764c65a7d79284::t_68d023b3561bc7 232-236,254-256,260-262,840-844,860-862
+  s_764c65a7d79284::t_6d8b9ccb892c46 929-933
+  s_764c65a7d79284::t_347b59c02d87b6 2,10,205-207,210-214,221,225-231,237,241,243-253,257-259,263-264,796,810,845
+web/pages/construct/models/index.tsx
+  s_764c65a7d79284::t_347b59c02d87b6 33
+packages/dbgpt-app/src/dbgpt_app/openapi/api_v1/tests/test_model_types.py
+  s_764c65a7d79284::t_05dcc5e835cb6e 73-86,93-102
+  s_764c65a7d79284::t_6d8b9ccb892c46 87-92
+packages/dbgpt-core/src/dbgpt/model/cluster/registry.py
+  s_764c65a7d79284::t_6efaef91f6d829 197
+packages/dbgpt-core/src/dbgpt/model/parameter.py
+  s_764c65a7d79284::t_68d023b3561bc7 14-15,17-18,295-297,306-308
+  s_764c65a7d79284::t_49a357e2479f33 289,291-292,294
+  s_764c65a7d79284::t_05dcc5e835cb6e 16,293
+packages/dbgpt-core/src/dbgpt/model/cluster/worker/manager.py
+  s_764c65a7d79284::t_68d023b3561bc7 319-320
+  s_764c65a7d79284::t_05dcc5e835cb6e 122-123,276,307-312,370
+  s_764c65a7d79284::t_6efaef91f6d829 1146-1153,1155-1157,1169
+  s_764c65a7d79284::t_49a357e2479f33 48-49,247
+  s_764c65a7d79284::t_6d8b9ccb892c46 273-275
+docs/i18n/zh-CN/docusaurus-plugin-content-docs/current/installation/model_service/cluster_ha.md
+  s_764c65a7d79284::t_6efaef91f6d829 51,172
+packages/dbgpt-core/src/dbgpt/model/cluster/worker/tests/test_gateway_identity.py
+  s_764c65a7d79284::t_6d8b9ccb892c46 85-88,96-98
+  s_764c65a7d79284::t_68d023b3561bc7 17-30,45-47,50-52,61-62,67-72,79,81
+  s_764c65a7d79284::t_6649c17f8d3e4a 1,3-5,7-9,11-16,31-44,48-49,53-60,63-64,66,73-78,80
+  s_764c65a7d79284::t_05dcc5e835cb6e 2,6,10,65,82-84,89-95,99-115
+packages/dbgpt-core/src/dbgpt/model/model_id.py
+  s_764c65a7d79284::t_68d023b3561bc7 37-39,85-87
+  s_764c65a7d79284::t_05dcc5e835cb6e 13,16,29,34-35,41,50
+  s_764c65a7d79284::t_49a357e2479f33 3-6,8,10,14-15,17-28,30-33,36,40,42-49,51,79,84
+  s_764c65a7d79284::t_7ab735b279c600 11-12
+packages/dbgpt-core/src/dbgpt/model/cluster/registry_impl/db_storage.py
+  s_764c65a7d79284::t_6efaef91f6d829 4,12-13,15,62,74-81,85-86,100,118
+  s_764c65a7d79284::t_68d023b3561bc7 82-84
+docs/docs/installation/model_service/cluster_ha.md
+  s_764c65a7d79284::t_6efaef91f6d829 51,172
+packages/dbgpt-core/src/dbgpt/model/cluster/worker/remote_manager.py
+  s_764c65a7d79284::t_49a357e2479f33 175,207
+packages/dbgpt-serve/src/dbgpt_serve/model/tests/test_provider_routing.py
+  s_764c65a7d79284::t_347b59c02d87b6 3,114,127-130,145-146,158,164,170
+  s_764c65a7d79284::t_6d8b9ccb892c46 188-190,197-198
+  s_764c65a7d79284::t_d1e01df31acd9d 23,27,179-187,191-196,199-202
+  s_764c65a7d79284::t_68d023b3561bc7 175-176
+web/lib/model-runtime.test.ts
+  s_764c65a7d79284::t_347b59c02d87b6 13-29
+packages/dbgpt-core/src/dbgpt/model/cluster/tests/registry_impl/test_storage_registry.py
+  s_764c65a7d79284::t_d1e01df31acd9d 6-7,12-16,94-97,109-116,120,124-125
+  s_764c65a7d79284::t_6d8b9ccb892c46 98-108,117-119,121-123
+  s_764c65a7d79284::t_932e12eec9c2dc 126-127
+docs/i18n/zh-CN/docusaurus-plugin-content-docs/current/installation/advanced_usage/OpenAI_SDK_call.md
+  s_764c65a7d79284::t_b19ad5633f1b9f 43-69
+packages/dbgpt-core/src/dbgpt/model/cluster/worker/tests/test_manager.py
+  s_764c65a7d79284::t_6efaef91f6d829 21,129,136,141,148,164
+packages/dbgpt-core/src/dbgpt/model/base.py
+  s_764c65a7d79284::t_6efaef91f6d829 39
+web/lib/model-runtime.ts
+  s_764c65a7d79284::t_347b59c02d87b6 19-22,28-32
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "73621bf48a9009b8a7d080db230e3fc91a081318",
+  "prompts": {},
+  "sessions": {
+    "s_764c65a7d79284": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2cb7a-c58d-75f2-9a62-dc60d729013b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "alan.cl <alan.cl@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_05dcc5e835cb6e": 15,
+    "t_347b59c02d87b6": 15,
+    "t_49a357e2479f33": 15,
+    "t_6649c17f8d3e4a": 15,
+    "t_68d023b3561bc7": 15,
+    "t_6d8b9ccb892c46": 15,
+    "t_6efaef91f6d829": 15,
+    "t_b19ad5633f1b9f": 15,
+    "t_d1e01df31acd9d": 15
+  }
+}

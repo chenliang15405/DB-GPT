@@ -1,0 +1,35 @@
+web/components/chat/header/model-selector.tsx
+  s_764c65a7d79284::t_b1b2cbb69f747f 6,39,71
+web/new-components/common/modelSelector/index.tsx
+  s_764c65a7d79284::t_b1b2cbb69f747f 24
+web/tests/dashboard-e2e/gallery-asset-migration.spec.ts
+  s_764c65a7d79284::t_9ea9a63b7ef310 214-218
+  s_764c65a7d79284::t_54a19205391447 197-213,219-220
+web/lib/model-runtime.ts
+  s_764c65a7d79284::t_b1b2cbb69f747f 26-29,34-35
+web/lib/model-runtime.test.ts
+  s_764c65a7d79284::t_54a19205391447 6,14-19
+web/pages/mobile/chat/components/ModelSelector.tsx
+  s_764c65a7d79284::t_b1b2cbb69f747f 2,14,46,55
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "218fb723720e5df075f92606d6b5177896909099",
+  "prompts": {},
+  "sessions": {
+    "s_764c65a7d79284": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2cb7a-c58d-75f2-9a62-dc60d729013b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "alan.cl <alan.cl@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_54a19205391447": 15,
+    "t_9ea9a63b7ef310": 15,
+    "t_b1b2cbb69f747f": 15
+  }
+}
