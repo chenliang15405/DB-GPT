@@ -1,0 +1,22 @@
+packages/dbgpt-core/src/dbgpt/model/cluster/tests/registry_impl/test_storage_registry.py
+  s_764c65a7d79284::t_b4f8124bd06039 108-112,114-115
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "8a00bc0f43b7028a8e59f5d002743771984bf2ef",
+  "prompts": {},
+  "sessions": {
+    "s_764c65a7d79284": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2cb7a-c58d-75f2-9a62-dc60d729013b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "alan.cl <alan.cl@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_b4f8124bd06039": 26
+  }
+}
